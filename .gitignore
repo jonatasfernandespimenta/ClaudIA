@@ -118,3 +118,6 @@ prisma/*.sqlite
 prisma/*.sqlite3
 
 qdrant_storage/
+
+# Backups de banco (contêm dados pessoais)
+*.db.backup
