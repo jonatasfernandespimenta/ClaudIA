@@ -1,5 +1,7 @@
 # 🤖 ClaudIA - Assistente Inteligente de Produtividade CLI
 
+> 📅 Em desenvolvimento desde [agosto de 2025](https://github.com/jonatasfernandespimenta/ClaudIA/commit/7ed8def4161d0e6726a6d3e0d07b7109d13ec9be).
+
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
